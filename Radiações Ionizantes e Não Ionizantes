@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#e9e7df">
+<title>Radiações ionizantes e não ionizantes | Seminário de Física</title>
+<style>
+:root{--bg:#f7f6f1;--paper:#fffefa;--ink:#26343a;--muted:#64747a;--teal:#477b78;--blue:#7896aa;--peach:#e8c8b5;--line:#e5e4dc;--soft:#edf2ef;--shadow:0 12px 35px #253b3510}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:78px}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+header{position:sticky;top:0;z-index:10;background:#f7f6f1ed;backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+nav{max-width:1100px;margin:auto;padding:10px 16px;display:flex;gap:12px;align-items:center;overflow-x:auto;white-space:nowrap}nav strong{color:var(--teal);margin-right:8px}nav a{font-size:.83rem;color:var(--muted);text-decoration:none;padding:6px 8px;border-radius:20px}nav a:hover{background:var(--soft);color:var(--ink)}
+main{max-width:1000px;margin:auto;padding:0 18px}.hero{min-height:76vh;display:grid;align-content:center;padding:70px 0 55px;position:relative}.eyebrow{color:var(--teal);font-size:.78rem;font-weight:800;letter-spacing:.13em;text-transform:uppercase}
+h1{font-size:clamp(2.4rem,8vw,5.4rem);line-height:1.02;letter-spacing:-.055em;max-width:850px;margin:18px 0}h2{font-size:clamp(1.7rem,5vw,2.5rem);line-height:1.15;letter-spacing:-.035em;margin:0 0 18px}h3{margin:0 0 8px;font-size:1.08rem}.lead{font-size:1.16rem;color:var(--muted);max-width:650px}.btn{display:inline-block;background:var(--teal);color:white;text-decoration:none;padding:12px 20px;border-radius:30px;font-weight:700;margin-top:18px}.hero-art{position:absolute;right:3%;bottom:7%;width:min(27vw,220px);opacity:.9}.section{padding:68px 0;border-top:1px solid var(--line)}.intro{color:var(--muted);max-width:760px}.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:24px}.card{background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:21px;box-shadow:var(--shadow)}.tag{display:inline-block;background:var(--soft);color:var(--teal);font-size:.75rem;font-weight:800;padding:4px 9px;border-radius:20px;margin-bottom:10px}.formula{font-size:clamp(2rem,6vw,3rem);font-weight:800;color:var(--teal);letter-spacing:.03em;text-align:center;padding:18px}.note{background:#f1eee6;border-left:4px solid var(--peach);padding:14px 17px;border-radius:0 12px 12px 0;color:#526066;margin-top:18px}
+.timeline{display:grid;gap:12px;margin-top:25px}.event{display:grid;grid-template-columns:76px 1fr;gap:14px;align-items:start}.year{font-weight:850;color:var(--teal);font-size:1.1rem;padding-top:3px}.event p{margin:0;color:var(--muted)}.grid4{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:24px}.emoji{font-size:1.7rem;margin-bottom:8px}.quiz{display:grid;gap:14px;margin-top:24px}.question{background:var(--paper);border:1px solid var(--line);padding:18px;border-radius:16px}.question p{margin:0 0 12px;font-weight:700}.answers{display:flex;gap:9px}.answers button{border:1px solid #cbd5d1;background:#fff;border-radius:20px;padding:8px 17px;font:inherit;font-weight:700;cursor:pointer}.answers button:hover{background:var(--soft)}.answers button:disabled{opacity:.55;cursor:default}.feedback{font-size:.9rem;margin:10px 0 0;color:var(--muted)}.feedback.ok{color:#26724e}.feedback.no{color:#a14e43}#score{margin-top:20px;padding:16px;background:var(--soft);border-radius:14px;font-weight:800}.refs{padding-left:20px}.refs li{margin:10px 0}.refs a{color:var(--teal);overflow-wrap:anywhere}.footer{background:#eaece6;margin-top:25px;padding:30px 18px;text-align:center;color:#59686b;font-size:.9rem}.footer strong{color:var(--ink)}small{color:var(--muted)}
+@media(max-width:650px){nav{gap:4px}nav strong{display:none}nav a{font-size:.78rem;padding:6px}.hero{min-height:68vh}.hero-art{width:105px;right:4%;bottom:2%;opacity:.55}.two,.grid4{grid-template-columns:1fr}.section{padding:52px 0}.event{grid-template-columns:62px 1fr}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header><nav aria-label="Menu principal">
+<strong>FÍSICA • 3º ano</strong>
+<a href="#capa">Início</a><a href="#oque">O que é</a><a href="#fisica">Como funciona</a><a href="#historia">História</a><a href="#aplicacoes">Aplicações</a><a href="#quiz">Fato ou Fake</a><a href="#curiosidades">Curiosidades</a><a href="#fontes">Referências</a>
+</nav></header>
+<main>
+<section class="hero" id="capa">
+<span class="eyebrow">Seminário de Física · 3º ano do Ensino Médio</span>
+<h1>Radiações<br><span style="color:var(--teal)">ionizantes</span> e não ionizantes</h1>
+<p class="lead">A radiação está na luz do Sol, no sinal do celular e em exames médicos. Entender como ela funciona é o primeiro passo para usar seus benefícios com responsabilidade.</p>
+<a class="btn" href="#oque">Começar a explorar ↓</a>
+<svg class="hero-art" viewBox="0 0 220 220" role="img" aria-label="Ilustração abstrata de ondas"><circle cx="110" cy="110" r="17" fill="#477b78"/><g fill="none" stroke="#7896aa" stroke-width="3"><circle cx="110" cy="110" r="43"/><circle cx="110" cy="110" r="70"/><circle cx="110" cy="110" r="98"/></g><path d="M110 12V208M12 110H208" stroke="#e8c8b5" stroke-width="2" stroke-dasharray="5 7"/></svg>
+</section>
+
+<section class="section" id="oque">
+<span class="eyebrow">01 · Conceito</span><h2>O que é radiação?</h2>
+<p class="intro">Radiação é a energia que se propaga pelo espaço ou por um material, na forma de ondas eletromagnéticas ou de partículas. Ela pode ter origem natural, como a luz solar e a radiação cósmica, ou ser produzida por equipamentos e processos tecnológicos.</p>
+<p class="intro">A classificação em <strong>ionizante</strong> e <strong>não ionizante</strong> depende da capacidade de provocar ionização: retirar elétrons de átomos ou moléculas. A radiação ionizante tem energia suficiente para isso; a não ionizante, em condições usuais, não tem energia por fóton suficiente para ionizar diretamente, embora possa produzir aquecimento ou efeitos fotoquímicos.</p>
+<div class="two">
+<article class="card"><span class="tag">IONIZANTE</span><h3>Energia por fóton elevada</h3><p>Inclui raios X, raios gama e a parte mais energética do ultravioleta. Partículas alfa, beta e nêutrons também são radiações ionizantes, mas não são ondas eletromagnéticas.</p></article>
+<article class="card"><span class="tag">NÃO IONIZANTE</span><h3>Não remove elétrons diretamente</h3><p>Inclui ondas de rádio, micro-ondas, infravermelho, luz visível e a maior parte do ultravioleta. Seus efeitos dependem da frequência, intensidade e tempo de exposição.</p></article>
+</div>
+<div class="note"><strong>Importante:</strong> “não ionizante” não significa “sempre inofensiva”, e “ionizante” não significa que qualquer exposição cause dano. O risco depende da dose, do tipo de radiação e das condições de exposição.</div>
+</section>
+
+<section class="section" id="fisica">
+<span class="eyebrow">02 · Física por trás</span><h2>Como funciona?</h2>
+<p class="intro">Ondas eletromagnéticas são formadas por campos elétrico e magnético que oscilam e se propagam transportando energia. No vácuo, propagam-se à velocidade da luz. A frequência indica quantas oscilações acontecem por segundo; quanto maior a frequência, menor o comprimento de onda.</p>
+<div class="card"><div class="formula">E = h · f</div><p><strong>Energia de um fóton</strong></p><p><strong>E</strong> = energia do fóton (joules); <strong>h</strong> = constante de Planck (aproximadamente 6,626 × 10⁻³⁴ J·s); <strong>f</strong> = frequência da onda (hertz).</p><p>Assim, fótons de maior frequência carregam mais energia. Se essa energia alcançar o valor necessário para ionizar determinado átomo ou molécula, pode ocorrer a retirada de um elétron. O limite depende da substância: não existe uma única frequência de corte válida para toda matéria.</p></div>
+<div class="note">A intensidade de uma onda está relacionada à energia que chega por área e por tempo. Ela não deve ser confundida com a energia de cada fóton: aumentar a intensidade aumenta o número de fótons, enquanto a frequência determina a energia de cada um.</div>
+</section>
+
+<section class="section" id="historia">
+<span class="eyebrow">03 · Linha do tempo</span><h2>Descobertas que mudaram a ciência</h2>
+<div class="timeline">
+<div class="event"><div class="year">1895</div><div><h3>Wilhelm Conrad Röntgen</h3><p>Descobre os raios X ao estudar descargas elétricas em tubos de vácuo.</p></div></div>
+<div class="event"><div class="year">1896</div><div><h3>Henri Becquerel</h3><p>Identifica a emissão espontânea de radiação por sais de urânio, descoberta que inicia o estudo da radioatividade.</p></div></div>
+<div class="event"><div class="year">1898</div><div><h3>Marie e Pierre Curie</h3><p>Anunciam a descoberta dos elementos polônio e rádio em pesquisas sobre radioatividade.</p></div></div>
+<div class="event"><div class="year">1900</div><div><h3>Max Planck</h3><p>Propõe a quantização da energia para explicar a radiação emitida por corpos aquecidos, marco da teoria quântica.</p></div></div>
+<div class="event"><div class="year">1905</div><div><h3>Albert Einstein</h3><p>Explica o efeito fotoelétrico usando a ideia de quanta de luz, que mais tarde seriam chamados fótons.</p></div></div>
+</div>
+</section>
+
+<section class="section" id="aplicacoes">
+<span class="eyebrow">04 · No cotidiano</span><h2>Aplicações no dia a dia</h2>
+<div class="grid4">
+<article class="card"><div class="emoji">🩻</div><h3>Radiografia e tomografia</h3><p>Raios X atravessam o corpo de maneiras diferentes conforme os tecidos, permitindo formar imagens internas. São exames que usam radiação ionizante e exigem protocolos de proteção.</p></article>
+<article class="card"><div class="emoji">📡</div><h3>Comunicação sem fio</h3><p>Rádio, televisão, Wi‑Fi e telefonia móvel usam ondas eletromagnéticas não ionizantes para transmitir informações.</p></article>
+<article class="card"><div class="emoji">🍲</div><h3>Forno de micro-ondas</h3><p>Micro-ondas transferem energia principalmente para moléculas polares, como a água, aquecendo os alimentos. O aparelho possui blindagem e travas de segurança.</p></article>
+<article class="card"><div class="emoji">☀️</div><h3>Luz solar e saúde</h3><p>A luz visível permite enxergar; o infravermelho está associado à transferência de calor. A radiação ultravioleta pode causar queimaduras e aumentar o risco de câncer de pele.</p></article>
+</div>
+</section>
+
+<section class="section" id="quiz">
+<span class="eyebrow">05 · Teste seus conhecimentos</span><h2>Fato ou Fake?</h2>
+<p class="intro">Leia cada afirmação e escolha uma resposta. Você só poderá responder uma vez por questão.</p>
+<div class="quiz" id="questions"></div>
+<div id="score" aria-live="polite">Placar: responda às 5 afirmações para ver seu resultado.</div>
+</section>
+
+<section class="section" id="curiosidades">
+<span class="eyebrow">06 · Você sabia?</span><h2>Curiosidades</h2>
+<div class="grid4">
+<article class="card"><div class="emoji">🌌</div><h3>Radiação natural</h3><p>Recebemos pequenas quantidades de radiação ionizante natural do solo, de materiais presentes no ambiente e dos raios cósmicos.</p></article>
+<article class="card"><div class="emoji">🧱</div><h3>Blindagem depende do tipo</h3><p>Papel pode deter partículas alfa; materiais como plástico ou alumínio podem ser usados contra beta; chumbo ou concreto são empregados para atenuar raios X e gama, conforme a energia.</p></article>
+<article class="card"><div class="emoji">🧬</div><h3>Ionização e células</h3><p>A radiação ionizante pode danificar moléculas, inclusive o DNA. As células têm mecanismos de reparo, mas danos não reparados podem trazer consequências.</p></article>
+<article class="card"><div class="emoji">🔬</div><h3>Nem toda radiação é igual</h3><p>Raios X e gama são ambos ionizantes, mas têm origens físicas típicas diferentes: raios X surgem de processos eletrônicos; gama, de transições nucleares.</p></article>
+</div>
+</section>
+
+<section class="section" id="fontes">
+<span class="eyebrow">07 · Para aprofundar</span><h2>Referências confiáveis</h2>
+<p class="intro">Materiais consultados para preparar este conteúdo:</p>
+<ol class="refs">
+<li><strong>OpenStax — University Physics, Volume 3.</strong> Capítulo 6: fótons e efeito fotoelétrico. <a href="https://openstax.org/books/university-physics-volume-3/pages/6-2-photoelectric-effect" target="_blank" rel="noopener">Acessar capítulo</a>.</li>
+<li><strong>Agência Internacional de Energia Atômica (AIEA).</strong> Diagnostic Radiology Physics: A Handbook for Teachers and Students — fundamentos de radiações ionizantes e não ionizantes. <a href="https://www-pub.iaea.org/MTCD/Publications/PDF/Pub1564webNew-74666420.pdf" target="_blank" rel="noopener">Acessar publicação</a>.</li>
+<li><strong>Comissão Nacional de Energia Nuclear (CNEN).</strong> Norma de proteção radiológica e segurança de fontes de radiação. <a href="https://www.gov.br/cnen/pt-br/acesso-rapido/normas/grupo-3/grupo-3-protecao-radiologica" target="_blank" rel="noopener">Consultar normas</a>.</li>
+<li><strong>OpenStax — University Physics, Volume 3.</strong> Capítulo 1: propagação da luz e ondas eletromagnéticas. <a href="https://openstax.org/books/university-physics-volume-3/pages/1-introduction" target="_blank" rel="noopener">Acessar capítulo</a>.</li>
+</ol>
+</section>
+</main>
+<footer class="footer">
+<strong>E. E. Veríssimo Teixeira Costa</strong> · Curral de Dentro/MG<br>
+Física e Educação Digital · Prof. Clayton Ramos · Turma 3º REG 01<br>
+Integrantes: Moisés, Kauan Mendes, Kauã Henrique, José Artur, Ariel e Gustavo
+</footer>
+<script>
+const data=[
+{q:"Raios X são uma forma de radiação eletromagnética ionizante.",a:"Fato",e:"Raios X têm fótons de alta energia e podem ionizar átomos e moléculas."},
+{q:"Ondas de rádio têm, em geral, energia por fóton maior que a dos raios X.",a:"Fake",e:"Ondas de rádio têm frequência e energia por fóton muito menores que os raios X."},
+{q:"A radiação não ionizante pode aquecer materiais.",a:"Fato",e:"Micro-ondas e infravermelho, por exemplo, podem transferir energia e produzir aquecimento."},
+{q:"Toda exposição à radiação ionizante causa imediatamente uma doença.",a:"Fake",e:"O efeito depende de fatores como dose, tipo de radiação, região exposta e tempo; nem toda exposição provoca doença."},
+{q:"A luz visível faz parte do espectro eletromagnético.",a:"Fato",e:"A luz visível é uma faixa do espectro eletromagnético, entre o infravermelho e o ultravioleta."}
+];
+let correct=0,answered=0;
+const area=document.getElementById("questions");
+data.forEach((item,i)=>{
+ const box=document.createElement("article");box.className="question";
+ const p=document.createElement("p");p.textContent=(i+1)+". "+item.q;box.appendChild(p);
+ const controls=document.createElement("div");controls.className="answers";
+ ["Fato","Fake"].forEach(choice=>{
+  const b=document.createElement("button");b.type="button";b.textContent=choice;
+  b.addEventListener("click",()=>{
+   if(box.dataset.done)return;box.dataset.done="1";answered++;
+   const ok=choice===item.a;if(ok)correct++;
+   controls.querySelectorAll("button").forEach(x=>x.disabled=true);
+   const f=document.createElement("p");f.className="feedback "+(ok?"ok":"no");
+   f.textContent=(ok?"✓ Você acertou! ":"✗ Não foi dessa vez. ")+item.e;box.appendChild(f);
+   document.getElementById("score").textContent=answered===5?`Resultado final: ${correct} de 5 acertos. ${correct===5?"Excelente trabalho!":"Revise os conceitos e tente explicar cada resposta."}`:`Placar: ${correct} acerto(s) em ${answered} questão(ões).`;
+  });controls.appendChild(b);
+ });
+ box.appendChild(controls);area.appendChild(box);
+});
+</script>
+</body>
+</html>
